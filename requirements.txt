@@ -2,3 +2,6 @@ ollama
 flask
 pytest
 python-dotenv
+sqlalchemy
+psycopg2-binary
+flask-sqlalchemy
