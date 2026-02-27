@@ -1,0 +1,4 @@
+ollama
+flask
+pytest
+python-dotenv
